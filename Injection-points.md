@@ -144,7 +144,7 @@ public class Bruh {
 }
 ```
 
-Parameter `ordinal` work same as at @OnReturn.
+Parameter `ordinal` work same as at `@OnReturn`.
 
 ## @OnExpression
 
@@ -189,10 +189,10 @@ public class Bruh {
 }
 ```
 
-Parameter `shift` work same as at @OnMethodCall.
+Parameter `shift` work same as at `@OnMethodCall`.
 If used `INSTEAD` and expression have non-void type, hook-method should return same type, returned value will be used instead of original.
 
-Parameter `ordinal` work same as at @OnMethodCall.
+Parameter `ordinal` work same as at `@OnMethodCall`.
 
 
 
