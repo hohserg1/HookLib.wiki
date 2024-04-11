@@ -70,7 +70,7 @@ public class Bruh {
 ```
 
 
-## OnMethodCall
+## @OnMethodCall
 
 This annotation signals call of hook-method will be inserted at call of some method in body of target method.
 
@@ -146,7 +146,7 @@ public class Bruh {
 
 Parameter `ordinal` work same as at @OnReturn.
 
-## OnExpression
+## @OnExpression
 
 This annotation signals call of hook-method will be inserted at some expression in body of target method.
 
