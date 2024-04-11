@@ -44,7 +44,7 @@ HookContainer annotation signals that class contains "hooks".
 
 Hook annotation signals that method is hook.
 
-OnBegin annotation signals HookLib will insert call of hook-method at start of target method.
+OnBegin annotation signals call of hook-method will be inserted at start of target method.
 
 First argument of hook-method is a target class. Value of first argument will be `this` of target class, or `null` if target method is static.
 
