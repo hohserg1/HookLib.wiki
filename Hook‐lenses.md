@@ -1,4 +1,7 @@
+Lenses is a way to access to some private members of target class.
+
 ## @FieldLens
+
 This annotation allow to access to some field of target class.
 
 Example:
