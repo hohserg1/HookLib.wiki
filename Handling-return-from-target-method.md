@@ -45,3 +45,26 @@ public class Bruh {
      }
 }
 ```
+Example return if target method return type is void:
+```java
+@Hook
+@OnBegin
+public static ReturnSolve<Void> kek(Bruh self, int arg) {
+     if(arg == 0){
+          return ReturnSolve.yes(null);
+     }
+     return ReturnSolve.no();
+}
+```
+```java
+public class Bruh {
+     public void kek(int arg) {
+          //hook-method call inserted
+          ReturnSolve<Void> maybeReturn = MyHooks.kek(this, arg);
+          if(maybeReturn instanceof ReturnSolve.Yes){
+               return;
+          }
+          ...
+     }
+}
+```
