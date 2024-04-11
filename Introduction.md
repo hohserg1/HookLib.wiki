@@ -26,7 +26,7 @@ Then we need to write hook:
 public class MyHooks {
      @Hook
      @OnBegin
-     public static kek(Bruh self, int arg) {
+     public static void kek(Bruh self, int arg) {
           System.out.println("here!");
      }
 }
