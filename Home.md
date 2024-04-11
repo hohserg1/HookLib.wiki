@@ -2,5 +2,7 @@ Welcome to the HookLib wiki!
 
 ## Table of content
 [Introduction](https://github.com/hohserg1/HookLib/wiki/Introduction)
+
 [Handling return from target method](https://github.com/hohserg1/HookLib/wiki/Handling-return-from-target-method)
+
 [Injection points](https://github.com/hohserg1/HookLib/wiki/Injection-points)
