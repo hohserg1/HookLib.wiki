@@ -1,8 +1,13 @@
 MinecraftForge have feature which allow modders to modify existing code in the game without directly changing source code.
+
 Its a coremods.
+
 But base coremodding is hard and required jvm bytecode knowledge.
+
 HookLib makes coremodding extreamly easy by high level api.
+
 Basic structural element is a "hook". 
+
 Hook is a declaration which meaning how some target class will be changed.
 
 Lets check example.
@@ -36,12 +41,19 @@ public class Bruh {
 }
 ```
 HookContainer annotation signals that class contains "hooks". 
+
 Hook annotation signals that method is hook.
+
 OnBegin annotation signals HookLib will insert call of hook-method at start of target method.
+
 First argument of hook-method is a target class. Value of first argument will be `this` of target class, or `null` if target method is static.
+
 Name of hook-method should be same as a name of target method.
+
 Other arguments of hook-method should be same as a arguments of target method.
 
 Next reading:
+
 Handling return from target method
+
 Injection points
