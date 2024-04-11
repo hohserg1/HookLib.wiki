@@ -54,6 +54,6 @@ Other arguments of hook-method should be same as a arguments of target method.
 
 Next reading:
 
-Handling return from target method
+[Handling return from target method](https://github.com/hohserg1/HookLib/wiki/Handling-return-from-target-method)
 
-Injection points
+[Injection points](https://github.com/hohserg1/HookLib/wiki/Injection-points)
