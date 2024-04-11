@@ -46,9 +46,9 @@ public class Bruh {
 }
 ```
 
-@ReturnValue annotation allow to capture return value of target method.
+`@ReturnValue` annotation allow to capture return value of target method.
 
-Add additional argument with type of target method return type to hook-method and mark with this annotation:
+Add additional argument with type of target method return type to hook-method and mark with it annotation:
 ```java
 @Hook
 @OnReturn(ordinal = 1)
@@ -190,7 +190,7 @@ public class Bruh {
 ```
 
 Parameter `shift` work same as at @OnMethodCall.
-If used INSTEAD and expression have non-void type, hook-method should return same type, returned value will be used instead of original.
+If used `INSTEAD` and expression have non-void type, hook-method should return same type, returned value will be used instead of original.
 
 Parameter `ordinal` work same as at @OnMethodCall.
 
