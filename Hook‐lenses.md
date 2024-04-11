@@ -30,6 +30,6 @@ Type of hook-lens field should be `FieldAccessor<TargetClass, TargetFieldType>`
 
 Parameter `createField` allow to create new field in target class.
 
-## MethodLens
+## @MethodLens
 
 WIP
