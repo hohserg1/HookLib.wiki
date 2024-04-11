@@ -1,4 +1,4 @@
-Besides @OnBegin, few other annotation may be used to determine point in target method body where hook method call will be inserted.
+Besides `@OnBegin`, few other annotation may be used to determine point in target method body where hook method call will be inserted.
 
 ## @OnReturn
 
