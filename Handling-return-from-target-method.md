@@ -1,10 +1,10 @@
-Return value of hook method may affect return from target method.
+Return value of the hook method may affect a return from the target method.
 
 `void` meaning no return required.
 
-`ReturnSolve<A>` meaning return from target method will be if hook method will return `ReturnSolve.yes(value)`.
+`ReturnSolve<A>` meaning return from the target method will be if the hook method will return `ReturnSolve.yes(value)`.
 
-Other return type meaning return from target method will be always.
+Other return type meaning return from the target method will be always.
 
 Example always return:
 ```java
@@ -45,7 +45,7 @@ public class Bruh {
      }
 }
 ```
-Example return if target method return type is void:
+Example return if the target method return type is void:
 ```java
 @Hook
 @OnBegin
