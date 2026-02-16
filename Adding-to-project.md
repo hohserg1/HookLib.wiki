@@ -34,3 +34,5 @@ minecraft {
 ```
 
 3. Perform Gradle Refresh in your ide
+
+4. After first run: open `./config/hooklib.cfg` and turn `useClasspathCandidates` to `true`. This is only for running from ide
